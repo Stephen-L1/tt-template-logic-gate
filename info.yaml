@@ -35,14 +35,14 @@ pinout:
   uo[7]: "jfyt"
 
   # Bidirectional pins
-  uio[0]: "srg"
-  uio[1]: "dht"
-  uio[2]: "hdt"
-  uio[3]: "hft"
-  uio[4]: "jfy"
-  uio[5]: "cbv"
-  uio[6]: "dhf"
-  uio[7]: "sdf"
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
 
 # Do not change!
 yaml_version: 6
